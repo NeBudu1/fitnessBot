@@ -2,8 +2,9 @@ import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 import requests
 import json
+import os
 
-bot = telebot.TeleBot("7749107563:AAEOtySUGwzvW0gwPUuVly1BRNMnSfoEWw0")
+bot = telebot.TeleBot(os.getenv("BOT_TOKEN"))
 fitnessAi = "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"
 
 @bot.message_handler(commands=["start"])
